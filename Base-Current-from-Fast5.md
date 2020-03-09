@@ -1,4 +1,4 @@
-**Extract electrical current signal corresponding each single base in Guppy basecalled fast5**
+**Extract electrical current signal corresponding to each single base in Guppy basecalled fast5**
 
 For those involved in ONT sequencing they are probably have a very basic question: how can we get the current intensity signal for each basecalled base? Because this is a fundamental problem that will confuse the intuitive understanding of ONT sequencing signal and may block the more personalized development.
 
